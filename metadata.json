@@ -1,0 +1,8 @@
+{
+  "name": "QuietCue Tasks",
+  "description": "A clean Material Design 3 to-do and alarm app for Android and web that sets reliable reminders for every event so nothing slips through the cracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
